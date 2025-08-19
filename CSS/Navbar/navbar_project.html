@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #1a1a1a;
+      color: #ffff;
+    }
+    /* .nav-container{
+        padding-bottom: 20px;
+    } */
+    .navbar {
+      background-color: #c3b8b8;
+    }
+
+    .navbar ul {
+      list-style-type: none;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+    }
+
+    .navbar li {
+      display: inline;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: #000;
+      padding: 10px 15px;
+      transition: background-color 0.3s ease;
+      position: relative;
+    }
+
+    .navbar a::after {
+      content: "";
+      position: absolute;
+      height: 2px;
+      width: 100%;
+      bottom: 0;
+      left: 0;
+      background-color: #090c0c;
+      transform: scaleX(0);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .navbar a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .navbar .login-btn {
+      background-color: #2cb0d8;
+      border: none;
+      padding: 5px 15px;
+      cursor: pointer;
+      color: aliceblue;
+      font-weight: bold;
+    }
+    .nav-container2 {
+      padding-top: 2px;
+    }
+    .navbar2 {
+      background-color: #2b683c;
+      width: 200px;
+      padding: 20px;
+    }
+
+    .navbar2 ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+    }
+    .navbar2 li {
+      margin-bottom: 12px;
+    }
+    .navbar2 a {
+      text-decoration: none;
+      color: #fff;
+      padding: 10px 15px;
+      display: block;
+      transition: background-color 0.3s ease;
+    }
+    .navbar2 a:hover {
+      background-color: #0dd109;
+    }
+    .navbar2 .login-btn2 {
+      background-color: #0dd109;
+      border: 1px solid transparent; /* Add transparent border */   
+      width: 100%;
+      padding: 10px;
+      cursor: pointer;
+      color: aliceblue;
+      font-weight: bold;
+      margin-top: 10px;
+      position: relative;
+      box-sizing: border-box;
+      border: none;
+    }
+    .navbar2 .login-btn2:hover {
+      background-color: #0a9b08;
+      border: 1px solid #fff;
+    }
+    .nav-container-3 {
+      padding-top: 2px;
+    }
+
+    .navbar-3 {
+      background-color: #4a3fe9;
+      padding: 20px;
+    }
+    .navbar-3 ul{
+        list-style-type: none;
+        display: flex;
+        padding: 0;
+        margin: 0;
+        justify-content: space-around;
+
+
+    }
+  </style>
+  <body>
+    <div class="nav-container">
+      <h2>Horizental Navbar with underline effect</h2>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Project</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><button class="login-btn">Login</button></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="nav-container2">
+      <h2>Horizontal Navbar</h2>
+      <nav class="navbar2">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Project</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <button class="login-btn2">Login</button>
+      </nav>
+    </div>
+
+    <div class="nav-container-3">
+      <h2>Horizental Navbar with underline effect</h2>
+      <nav class="navbar-3">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li class="dropdown"><a href="#">About</a>
+            <div class="dropdown-content">
+                <a href="#">Our Team</a>
+                <a href="#">Our Story</a>
+                <a href="#">Contact</a>     
+            </div>
+        </li>
+          <li><a href="#">Project</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><button class="login-btn-3">Login</button></li>
+        </ul>
+      </nav>
+    </div>
+
+  </body>
+</html>
