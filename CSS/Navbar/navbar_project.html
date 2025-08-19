@@ -109,20 +109,41 @@
     }
     .nav-container-3 {
       padding-top: 2px;
+      padding-bottom: 100px;
     }
 
     .navbar-3 {
-      background-color: #4a3fe9;
+      background-color: #04012b;
       padding: 20px;
     }
     .navbar-3 ul{
         list-style-type: none;
-        display: flex;
         padding: 0;
         margin: 0;
-        justify-content: space-around;
+         display: flex;
+        justify-content: space-around;  
+        /* this will change on main or x axis. */
+        align-items: center;
+        /* This will change the y axis or top to buttom */
+    }
 
+    .navbar-3 a {
+      text-decoration: none;
+      color: #fff;
+      padding: 10px 15px;
+      display: block;
+      transition: background-color 0.3s ease;
+      position: relative;
+    }
 
+    .navbar-3 .dropdown-content{
+        display: none;
+    }
+
+    .navbar-3 .dropdown:hover .dropdown-content{
+        display: block;
+        position: absolute;
+        background-color: #2cb0d8;
     }
   </style>
   <body>
