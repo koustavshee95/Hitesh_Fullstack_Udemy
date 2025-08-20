@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+  background-color: #f0f0f0;
+}
+h1,
+h2 {
+  color: #333;
+}
+
+.container {
+  background-color: #fff;
+  border: 2px solid #333;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+.flex-container {
+  display: flex;
+  gap: 10px;
+}
+.box {
+  padding: 10px;
+  text-align: center;
+  color: #fff;
+}
+.pastel-1 {
+  background-color: #ffb3ba;
+}
+.pastel-2 {
+  background-color: #baffc9;
+}
+.pastel-3 {
+  background-color: #bae1ff;
+}
+.pastel-4 {
+  background-color: #ffffba;
+}
+.pastel-5 {
+  background-color: #ffdfba;
+}
