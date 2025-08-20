@@ -19,8 +19,10 @@ h2 {
 .flex-container {
   display: flex;
   gap: 10px;
+  height: auto;
 }
 .box {
+  display: flex;
   padding: 10px;
   text-align: center;
   color: #fff;
