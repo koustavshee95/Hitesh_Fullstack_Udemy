@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#main-container {
+  display: flex;
+  flex-direction: column; /* stack carousel on top, cards below */
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* card container styles */
+.card-container {
+  display: flex;
+  flex-wrap: wrap; /* allows wrapping on small screens */
+  gap: 20px; /* space between cards */
+  justify-content: center; /* center cards */
+  margin-top: 20px;
+}
+
+/* each card styling */
+.card {
+  width: 300px;
+  height: 400px;
+  border: 1px solid #ccc;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.carousel {
+  width: 80%; /* carousel takes 80% of screen width */
+  height: 450px;
+
+  max-width: 1000px; /* never go wider than 1000px */
+  aspect-ratio: 16 / 6;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 auto; /* center carousel */
+}
+.carousel img {
+  width: 100%; /* fit inside carousel */
+  height: 100%; /* keep aspect ratio */
+  display: block;
+  object-fit: cover; /* crop instead of stretching */
+}
+
+@media (max-width: 768px) {
+  .carousel {
+    width: 95%; /* more width on small screens */
+  }
+}
