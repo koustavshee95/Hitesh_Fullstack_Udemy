@@ -33,7 +33,6 @@ body {
 .carousel {
   width: 80%; /* carousel takes 80% of screen width */
   height: 450px;
-
   max-width: 1000px; /* never go wider than 1000px */
   aspect-ratio: 16 / 6;
   border-radius: 10px;
